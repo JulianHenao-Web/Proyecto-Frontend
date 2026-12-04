@@ -6,3 +6,39 @@
 //     height: 50vh;
 //     width: 80%;
 // }
+.welcome-card {
+    padding: 24px;
+}
+
+.welcome-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.welcome-email {
+    margin: 4px 0 16px;
+    color: #6c757d;
+}
+
+.role-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background-color: #e0f7fa;
+    color: #006064;
+    font-size: 15px;
+}
+
+.section-title {
+    margin-top: 0;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
